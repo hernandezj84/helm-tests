@@ -1,0 +1,16 @@
+replicaCount: 1
+
+image:
+  repository: tiicrc/devops-tools
+  tag: latest
+  pullPolicy: Always
+
+service:
+  port: 80
+
+persistence:
+  enabled: true
+  accessMode: ReadWriteOnce
+  size: 1Gi
+  mountPath: /data
+
